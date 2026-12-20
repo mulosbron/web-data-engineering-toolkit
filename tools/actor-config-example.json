@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "product-catalog-collector",
+  "title": "Product Catalog Collector",
+  "description": "Collects public product pages into a typed dataset.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "ts_empty",
+    "generatedBy": "FILL IN: tool and model"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json",
+    "keyValueStore": "./key_value_store_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

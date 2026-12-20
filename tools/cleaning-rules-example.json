@@ -1,0 +1,14 @@
+{
+  "fields": {
+    "name": { "type": "text" },
+    "price": { "type": "price", "currency_field": "currency", "decimal": "." },
+    "rating": { "type": "rating", "scale": 5 },
+    "review_count": { "type": "integer", "decimal": "." },
+    "in_stock": { "type": "boolean" },
+    "published": { "type": "date", "order": "DMY" },
+    "url": { "type": "url", "base": "https://example.com/" },
+    "phone": { "type": "phone" }
+  },
+  "dedupe_key": ["url"],
+  "keep_raw": true
+}

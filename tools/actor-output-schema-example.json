@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of the Product Catalog Collector",
+  "properties": {
+    "products": {
+      "type": "string",
+      "title": "Products",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "screenshots": {
+      "type": "string",
+      "title": "Screenshots",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys"
+    }
+  }
+}

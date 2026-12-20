@@ -1,0 +1,22 @@
+{
+  "actorKeyValueStoreSchemaVersion": 1,
+  "title": "Files of the Product Catalog Collector",
+  "collections": {
+    "screenshots": {
+      "title": "Screenshots",
+      "description": "Page captures kept for failed extractions.",
+      "keyPrefix": "screenshot-",
+      "contentTypes": [
+        "image/png"
+      ]
+    },
+    "state": {
+      "title": "State",
+      "description": "Checkpoint used to resume a run.",
+      "key": "STATE",
+      "contentTypes": [
+        "application/json"
+      ]
+    }
+  }
+}

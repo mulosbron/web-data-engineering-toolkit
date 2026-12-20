@@ -1,0 +1,54 @@
+{
+  "title": "Product Catalog Collector Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Start URLs",
+      "type": "array",
+      "description": "Category or product pages to start from.",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "url": "https://example.com/category"
+        }
+      ]
+    },
+    "maxItems": {
+      "title": "Maximum items",
+      "type": "integer",
+      "description": "Stop after this many products.",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "maxConcurrency": {
+      "title": "Maximum concurrency",
+      "type": "integer",
+      "description": "Pages requested at the same time.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "locale": {
+      "title": "Locale",
+      "type": "string",
+      "description": "Language of the collected pages.",
+      "editor": "select",
+      "default": "en",
+      "enum": [
+        "en",
+        "de",
+        "tr"
+      ],
+      "enumTitles": [
+        "English",
+        "German",
+        "Turkish"
+      ]
+    }
+  },
+  "required": [
+    "startUrls"
+  ]
+}

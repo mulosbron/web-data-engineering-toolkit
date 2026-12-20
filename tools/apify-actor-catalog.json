@@ -1,0 +1,358 @@
+{
+  "note": "Starting points, not guarantees. Actors are renamed, repriced and retired by their owners. Run `python scripts/apify_actor.py info <actor>` before use.",
+  "actors": [
+    {
+      "actor": "apify/instagram-profile-scraper",
+      "platform": "Instagram",
+      "use_for": "Profile data, follower counts, bio info"
+    },
+    {
+      "actor": "apify/instagram-post-scraper",
+      "platform": "Instagram",
+      "use_for": "Individual post details, engagement metrics"
+    },
+    {
+      "actor": "apify/instagram-comment-scraper",
+      "platform": "Instagram",
+      "use_for": "Comment extraction, sentiment analysis"
+    },
+    {
+      "actor": "apify/instagram-hashtag-scraper",
+      "platform": "Instagram",
+      "use_for": "Hashtag content, trending topics"
+    },
+    {
+      "actor": "apify/instagram-hashtag-stats",
+      "platform": "Instagram",
+      "use_for": "Hashtag performance metrics"
+    },
+    {
+      "actor": "apify/instagram-reel-scraper",
+      "platform": "Instagram",
+      "use_for": "Reels content and metrics"
+    },
+    {
+      "actor": "apify/instagram-search-scraper",
+      "platform": "Instagram",
+      "use_for": "Search users, places, hashtags"
+    },
+    {
+      "actor": "apify/instagram-tagged-scraper",
+      "platform": "Instagram",
+      "use_for": "Posts tagged with specific accounts"
+    },
+    {
+      "actor": "apify/instagram-followers-count-scraper",
+      "platform": "Instagram",
+      "use_for": "Follower count tracking"
+    },
+    {
+      "actor": "apify/instagram-scraper",
+      "platform": "Instagram",
+      "use_for": "Comprehensive Instagram data"
+    },
+    {
+      "actor": "apify/instagram-api-scraper",
+      "platform": "Instagram",
+      "use_for": "API-based Instagram access"
+    },
+    {
+      "actor": "apify/export-instagram-comments-posts",
+      "platform": "Instagram",
+      "use_for": "Bulk comment/post export"
+    },
+    {
+      "actor": "apify/facebook-pages-scraper",
+      "platform": "Facebook",
+      "use_for": "Page data, metrics, contact info"
+    },
+    {
+      "actor": "apify/facebook-page-contact-information",
+      "platform": "Facebook",
+      "use_for": "Published business contact details from pages"
+    },
+    {
+      "actor": "apify/facebook-posts-scraper",
+      "platform": "Facebook",
+      "use_for": "Post content and engagement"
+    },
+    {
+      "actor": "apify/facebook-comments-scraper",
+      "platform": "Facebook",
+      "use_for": "Comment extraction"
+    },
+    {
+      "actor": "apify/facebook-likes-scraper",
+      "platform": "Facebook",
+      "use_for": "Reaction analysis"
+    },
+    {
+      "actor": "apify/facebook-reviews-scraper",
+      "platform": "Facebook",
+      "use_for": "Page reviews"
+    },
+    {
+      "actor": "apify/facebook-groups-scraper",
+      "platform": "Facebook",
+      "use_for": "Group content and members"
+    },
+    {
+      "actor": "apify/facebook-events-scraper",
+      "platform": "Facebook",
+      "use_for": "Event data"
+    },
+    {
+      "actor": "apify/facebook-ads-scraper",
+      "platform": "Facebook",
+      "use_for": "Ad creative and targeting"
+    },
+    {
+      "actor": "apify/facebook-search-scraper",
+      "platform": "Facebook",
+      "use_for": "Search results"
+    },
+    {
+      "actor": "apify/facebook-reels-scraper",
+      "platform": "Facebook",
+      "use_for": "Reels content"
+    },
+    {
+      "actor": "apify/facebook-photos-scraper",
+      "platform": "Facebook",
+      "use_for": "Photo extraction"
+    },
+    {
+      "actor": "apify/facebook-marketplace-scraper",
+      "platform": "Facebook",
+      "use_for": "Marketplace listings"
+    },
+    {
+      "actor": "apify/facebook-followers-following-scraper",
+      "platform": "Facebook",
+      "use_for": "Follower/following lists"
+    },
+    {
+      "actor": "clockworks/tiktok-scraper",
+      "platform": "TikTok",
+      "use_for": "Comprehensive TikTok data"
+    },
+    {
+      "actor": "clockworks/free-tiktok-scraper",
+      "platform": "TikTok",
+      "use_for": "Free TikTok extraction"
+    },
+    {
+      "actor": "clockworks/tiktok-profile-scraper",
+      "platform": "TikTok",
+      "use_for": "Profile data"
+    },
+    {
+      "actor": "clockworks/tiktok-video-scraper",
+      "platform": "TikTok",
+      "use_for": "Video details and metrics"
+    },
+    {
+      "actor": "clockworks/tiktok-comments-scraper",
+      "platform": "TikTok",
+      "use_for": "Comment extraction"
+    },
+    {
+      "actor": "clockworks/tiktok-followers-scraper",
+      "platform": "TikTok",
+      "use_for": "Follower lists"
+    },
+    {
+      "actor": "clockworks/tiktok-user-search-scraper",
+      "platform": "TikTok",
+      "use_for": "Find users by keywords"
+    },
+    {
+      "actor": "clockworks/tiktok-hashtag-scraper",
+      "platform": "TikTok",
+      "use_for": "Hashtag content"
+    },
+    {
+      "actor": "clockworks/tiktok-sound-scraper",
+      "platform": "TikTok",
+      "use_for": "Trending sounds"
+    },
+    {
+      "actor": "clockworks/tiktok-ads-scraper",
+      "platform": "TikTok",
+      "use_for": "Ad content"
+    },
+    {
+      "actor": "clockworks/tiktok-discover-scraper",
+      "platform": "TikTok",
+      "use_for": "Discover page content"
+    },
+    {
+      "actor": "clockworks/tiktok-explore-scraper",
+      "platform": "TikTok",
+      "use_for": "Explore content"
+    },
+    {
+      "actor": "clockworks/tiktok-trends-scraper",
+      "platform": "TikTok",
+      "use_for": "Trending content"
+    },
+    {
+      "actor": "clockworks/tiktok-live-scraper",
+      "platform": "TikTok",
+      "use_for": "Live stream data"
+    },
+    {
+      "actor": "streamers/youtube-scraper",
+      "platform": "YouTube",
+      "use_for": "Video data and metrics"
+    },
+    {
+      "actor": "streamers/youtube-channel-scraper",
+      "platform": "YouTube",
+      "use_for": "Channel information"
+    },
+    {
+      "actor": "streamers/youtube-comments-scraper",
+      "platform": "YouTube",
+      "use_for": "Comment extraction"
+    },
+    {
+      "actor": "streamers/youtube-shorts-scraper",
+      "platform": "YouTube",
+      "use_for": "Shorts content"
+    },
+    {
+      "actor": "streamers/youtube-video-scraper-by-hashtag",
+      "platform": "YouTube",
+      "use_for": "Videos by hashtag"
+    },
+    {
+      "actor": "compass/crawler-google-places",
+      "platform": "Google Maps",
+      "use_for": "Business listings, ratings, contact info"
+    },
+    {
+      "actor": "compass/google-maps-extractor",
+      "platform": "Google Maps",
+      "use_for": "Detailed business data"
+    },
+    {
+      "actor": "compass/Google-Maps-Reviews-Scraper",
+      "platform": "Google Maps",
+      "use_for": "Review extraction"
+    },
+    {
+      "actor": "poidata/google-maps-email-extractor",
+      "platform": "Google Maps",
+      "use_for": "Email discovery from listings"
+    },
+    {
+      "actor": "apify/google-search-scraper",
+      "platform": "Other sites",
+      "use_for": "Google search results"
+    },
+    {
+      "actor": "apify/google-trends-scraper",
+      "platform": "Other sites",
+      "use_for": "Google Trends data"
+    },
+    {
+      "actor": "voyager/booking-scraper",
+      "platform": "Other sites",
+      "use_for": "Booking.com hotel data"
+    },
+    {
+      "actor": "voyager/booking-reviews-scraper",
+      "platform": "Other sites",
+      "use_for": "Booking.com reviews"
+    },
+    {
+      "actor": "maxcopell/tripadvisor-reviews",
+      "platform": "Other sites",
+      "use_for": "TripAdvisor reviews"
+    },
+    {
+      "actor": "vdrmota/contact-info-scraper",
+      "platform": "Other sites",
+      "use_for": "Contact enrichment from URLs"
+    },
+    {
+      "actor": "apify/e-commerce-scraping-tool",
+      "platform": "Online stores",
+      "use_for": "Products, reviews and sellers across marketplaces"
+    }
+  ],
+  "use_cases": {
+    "local-businesses": [
+      "compass/crawler-google-places",
+      "vdrmota/contact-info-scraper"
+    ],
+    "creator-discovery": [
+      "apify/instagram-profile-scraper",
+      "clockworks/tiktok-profile-scraper",
+      "streamers/youtube-channel-scraper"
+    ],
+    "brand-monitoring": [
+      "apify/instagram-tagged-scraper",
+      "apify/instagram-hashtag-scraper",
+      "compass/Google-Maps-Reviews-Scraper"
+    ],
+    "competitor-analysis": [
+      "apify/facebook-pages-scraper",
+      "apify/facebook-ads-scraper",
+      "apify/instagram-profile-scraper"
+    ],
+    "content-analytics": [
+      "apify/instagram-post-scraper",
+      "clockworks/tiktok-scraper",
+      "streamers/youtube-scraper"
+    ],
+    "trend-research": [
+      "apify/google-trends-scraper",
+      "clockworks/tiktok-trends-scraper",
+      "apify/instagram-hashtag-stats"
+    ],
+    "review-analysis": [
+      "compass/Google-Maps-Reviews-Scraper",
+      "voyager/booking-reviews-scraper",
+      "maxcopell/tripadvisor-reviews"
+    ],
+    "price-monitoring": [
+      "apify/e-commerce-scraping-tool"
+    ]
+  },
+  "chains": [
+    {
+      "goal": "Enrich local businesses",
+      "steps": [
+        "compass/crawler-google-places",
+        "vdrmota/contact-info-scraper"
+      ],
+      "join_on": "website"
+    },
+    {
+      "goal": "Vet creators",
+      "steps": [
+        "apify/instagram-profile-scraper",
+        "apify/instagram-comment-scraper"
+      ],
+      "join_on": "post URL"
+    },
+    {
+      "goal": "Study a competitor page",
+      "steps": [
+        "apify/facebook-pages-scraper",
+        "apify/facebook-posts-scraper"
+      ],
+      "join_on": "page URL"
+    },
+    {
+      "goal": "Compare local reputation",
+      "steps": [
+        "compass/crawler-google-places",
+        "compass/Google-Maps-Reviews-Scraper"
+      ],
+      "join_on": "place URL"
+    }
+  ]
+}

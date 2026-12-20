@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Collection Findings",
+  "description": "Mode B output of one specialist agent.",
+  "type": "object",
+  "required": [
+    "agent",
+    "scope",
+    "findings",
+    "not_checked"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "agent": {
+      "enum": [
+        "collection-strategist",
+        "extraction-engineer",
+        "browser-automation-engineer",
+        "crawler-engineer",
+        "provider-and-actor-engineer",
+        "data-quality-engineer",
+        "market-and-social-data-analyst",
+        "web-research-analyst",
+        "media-and-transcript-specialist"
+      ]
+    },
+    "scope": {
+      "type": "string",
+      "description": "Code, configuration, datasets and sites reviewed"
+    },
+    "findings": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "severity",
+          "confidence",
+          "evidence",
+          "impact",
+          "recommendation"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(STR|EXT|BRW|CRL|API|QLT|MKT|RES|MED)-[0-9]{3}$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "severity": {
+            "enum": [
+              "blocker",
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "confidence": {
+            "enum": [
+              "confirmed",
+              "likely",
+              "hypothesis"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "description": "path:line, script output, a sampled record or a cited page"
+            }
+          },
+          "impact": {
+            "type": "string",
+            "description": "What breaks, for whom, and how widely"
+          },
+          "recommendation": {
+            "type": "string"
+          },
+          "effort": {
+            "enum": [
+              "small",
+              "medium",
+              "large"
+            ]
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "not_checked": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Areas skipped and why"
+    }
+  }
+}
