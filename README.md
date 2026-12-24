@@ -1,132 +1,75 @@
 # Web Data Engineering Toolkit
 
-An agent toolkit for collecting data from the web: scraping, crawling, browser automation, Apify Actors, data cleaning, market and social data, research and transcripts. It works with Claude Code and other coding agents that read `SKILL.md`.
+Helps you collect data from the web and trust the result: scraping, crawling, browser automation, Apify Actors, cleaning, price and social data, research and transcripts.
 
-It has two modes. **Mode A** creates something: a collection plan, a scraper, a clean dataset or a cited report. **Mode B** audits a collector or dataset you already have, using several specialists and one final report.
+It checks whether data may be collected before it decides how. It does not bypass logins, paywalls, CAPTCHAs or blocks.
 
-The toolkit checks whether data may be collected before it decides how. It does not bypass logins, paywalls, CAPTCHAs or blocks.
+## Try asking
 
-## Repository structure
+- "Check whether we may collect the product prices on this site, and plan the simplest way to do it."
+- "Write a crawler for this documentation site that can resume after a stop."
+- "Audit the scraper in `./collector` and the dataset it produced yesterday."
+- "Compare today's export with last week's and tell me which prices changed."
+- "Find recent papers on retrieval evaluation and summarize where they disagree."
+- "Get the transcript of this video and list the main points with time links."
 
-```text
-web-data-engineering-toolkit/
-├── SKILL.md
-├── README.md
-├── agents/
-│   ├── browser-automation-engineer.md
-│   ├── collection-report-synthesizer.md
-│   ├── collection-strategist.md
-│   ├── crawler-engineer.md
-│   ├── data-quality-engineer.md
-│   ├── extraction-engineer.md
-│   ├── market-and-social-data-analyst.md
-│   ├── media-and-transcript-specialist.md
-│   ├── provider-and-actor-engineer.md
-│   └── web-research-analyst.md
-├── references/
-│   ├── academic-papers.md
-│   ├── access-and-compliance.md
-│   ├── browser-agents.md
-│   ├── building-apify-actors.md
-│   ├── cleaning-and-normalization.md
-│   ├── content-for-llms.md
-│   ├── crawl4ai.md
-│   ├── crawling-and-pagination.md
-│   ├── datasets-and-monitoring.md
-│   ├── go-browser-automation.md
-│   ├── hosted-scraping-apis.md
-│   ├── market-and-lead-data.md
-│   ├── method-selection.md
-│   ├── pacing-and-errors.md
-│   ├── playwright-automation.md
-│   ├── running-apify-actors.md
-│   ├── scrapling.md
-│   ├── selectors-and-resilience.md
-│   ├── social-platform-data.md
-│   ├── structured-extraction.md
-│   ├── video-and-transcripts.md
-│   └── web-research-workflow.md
-├── scripts/
-│   ├── apify_actor.py
-│   ├── audit_scraper.py
-│   ├── browser_check.py
-│   ├── clean_records.py
-│   ├── diff_datasets.py
-│   ├── page_extract.py
-│   ├── paper_search.py
-│   ├── record_io.py
-│   ├── robots_check.py
-│   ├── test_toolkit.py
-│   ├── validate_records.py
-│   ├── validate_toolkit.py
-│   └── video_transcript.py
-└── tools/
-    ├── actor-config-example.json
-    ├── actor-dataset-schema-example.json
-    ├── actor-input-schema-example.json
-    ├── actor-output-schema-example.json
-    ├── actor-store-schema-example.json
-    ├── apify-actor-catalog.json
-    ├── cleaning-rules-example.json
-    ├── collection-brief.schema.json
-    ├── collection-finding.schema.json
-    ├── collection-plan-template.md
-    ├── record-schema-example.json
-    ├── research-report-template.md
-    ├── scrapling-spider-example.py
-    ├── source-card-template.md
-    └── third-party-notices.md
+## Install
+
+```bash
+git clone https://github.com/mulosbron/web-data-engineering-toolkit ~/.claude/skills/web-data-engineering-toolkit
 ```
 
-There are no nested subdirectories inside `agents/`, `references/`, `scripts/` or `tools/`.
+This is the Claude Code skills folder. For another agent that reads `SKILL.md`, clone into its skills folder instead. Then describe your task in plain language: [SKILL.md](SKILL.md) picks the mode and the agents.
 
-## Agent map
+## Modes
 
-| Agent | Work |
+| Mode | Use it when | You get |
+|---|---|---|
+| **A: Create** | You need data, a scraper or research | A collection plan, a working scraper, a clean dataset or a cited report |
+| **B: Audit** | You have a scraper or dataset to check | Several specialist reviews merged into one report |
+
+## Agents
+
+| Agent | Use it for |
 |---|---|
-| `agents/collection-strategist.md` | Access review, source choice and method plan |
-| `agents/extraction-engineer.md` | Structured data, selectors and field mapping |
-| `agents/browser-automation-engineer.md` | Rendered pages, interaction flows and browser agents |
-| `agents/crawler-engineer.md` | Multi-page crawls, pagination, pacing and resume |
-| `agents/provider-and-actor-engineer.md` | Apify Actors and hosted scraping APIs |
-| `agents/data-quality-engineer.md` | Cleaning, validation, comparison and monitoring |
-| `agents/market-and-social-data-analyst.md` | Prices, reviews, competitors, leads and public social data |
-| `agents/web-research-analyst.md` | Web, news and academic research with citations |
-| `agents/media-and-transcript-specialist.md` | Transcripts, video summaries and reusable media |
-| `agents/collection-report-synthesizer.md` | One verified, ranked audit report |
+| [collection-strategist](agents/collection-strategist.md) | Access review, source choice and method |
+| [extraction-engineer](agents/extraction-engineer.md) | Structured data, selectors and field mapping |
+| [browser-automation-engineer](agents/browser-automation-engineer.md) | Rendered pages, interaction flows and browser agents |
+| [crawler-engineer](agents/crawler-engineer.md) | Multi-page crawls, pagination, pacing and resuming |
+| [provider-and-actor-engineer](agents/provider-and-actor-engineer.md) | Apify Actors and hosted scraping APIs |
+| [data-quality-engineer](agents/data-quality-engineer.md) | Cleaning, validation, comparison and monitoring |
+| [market-and-social-data-analyst](agents/market-and-social-data-analyst.md) | Prices, reviews, competitors, leads and public social data |
+| [web-research-analyst](agents/web-research-analyst.md) | Web, news and academic research with citations |
+| [media-and-transcript-specialist](agents/media-and-transcript-specialist.md) | Transcripts and video summaries |
+| [collection-report-synthesizer](agents/collection-report-synthesizer.md) | Merging audit findings into one report |
 
-## Example prompts
+## What's inside
 
-> Check whether we may collect the product prices on this site, and plan the simplest way to do it.
-
-> Write a crawler for this documentation site that can resume after a stop.
-
-> Audit the scraper in `./collector` and the dataset it produced yesterday.
-
-> Compare today's export with last week's and tell me which prices changed.
-
-> Find recent papers on retrieval evaluation and summarize where they disagree.
-
-> Get the transcript of this video and list the main points with time links.
+| Folder | Contents |
+|---|---|
+| `agents/` | Ten specialist prompts |
+| `references/` | Guides for access, extraction, crawling, browsers, providers and research |
+| `scripts/` | Extraction, cleaning, validation, comparison and audit |
+| `tools/` | Brief and finding schemas, example rules, Actor catalog and configuration, report templates, a runnable Scrapling spider |
 
 ## References
 
-| Area | Files in `references/` |
+| Topic | Guides |
 |---|---|
-| Plan | `access-and-compliance.md`, `method-selection.md` |
-| Extract and clean | `structured-extraction.md`, `selectors-and-resilience.md`, `cleaning-and-normalization.md` |
-| Crawl | `crawling-and-pagination.md`, `pacing-and-errors.md`, `crawl4ai.md`, `scrapling.md` |
-| Browser | `playwright-automation.md`, `go-browser-automation.md`, `browser-agents.md` |
-| Providers | `running-apify-actors.md`, `building-apify-actors.md`, `hosted-scraping-apis.md` |
-| Analysis | `market-and-lead-data.md`, `social-platform-data.md` |
-| Research and media | `web-research-workflow.md`, `academic-papers.md`, `video-and-transcripts.md`, `content-for-llms.md` |
-| Operate | `datasets-and-monitoring.md` |
+| Plan | [access-and-compliance](references/access-and-compliance.md), [method-selection](references/method-selection.md) |
+| Extract and clean | [structured-extraction](references/structured-extraction.md), [selectors-and-resilience](references/selectors-and-resilience.md), [cleaning-and-normalization](references/cleaning-and-normalization.md) |
+| Crawl | [crawling-and-pagination](references/crawling-and-pagination.md), [pacing-and-errors](references/pacing-and-errors.md), [crawl4ai](references/crawl4ai.md), [scrapling](references/scrapling.md) |
+| Browser | [playwright-automation](references/playwright-automation.md), [go-browser-automation](references/go-browser-automation.md), [browser-agents](references/browser-agents.md) |
+| Providers | [running-apify-actors](references/running-apify-actors.md), [building-apify-actors](references/building-apify-actors.md), [hosted-scraping-apis](references/hosted-scraping-apis.md) |
+| Analysis | [market-and-lead-data](references/market-and-lead-data.md), [social-platform-data](references/social-platform-data.md) |
+| Research and media | [web-research-workflow](references/web-research-workflow.md), [academic-papers](references/academic-papers.md), [video-and-transcripts](references/video-and-transcripts.md), [content-for-llms](references/content-for-llms.md) |
+| Operate | [datasets-and-monitoring](references/datasets-and-monitoring.md) |
 
 ## Scripts
 
-Run these from the repository folder.
+Run from the toolkit folder.
 
-```powershell
+```bash
 python scripts/robots_check.py https://example.com/products
 python scripts/page_extract.py https://example.com/products/1 --only jsonld,tables
 python scripts/browser_check.py page http://localhost:3000 --viewports desktop,mobile --out-dir shots
@@ -143,14 +86,10 @@ python scripts/video_transcript.py fetch <youtube-url> --timestamps --out transc
 
 Check the toolkit itself:
 
-```powershell
+```bash
 python scripts/validate_toolkit.py
 python -m unittest scripts/test_toolkit.py -v
 ```
-
-## Tools
-
-`tools/` holds JSON Schemas for the collection brief and audit findings, example rules and record schemas, a catalog of Apify Actors, example Actor configuration files, Markdown templates and a runnable Scrapling spider.
 
 ## Requirements
 
@@ -161,7 +100,7 @@ python -m unittest scripts/test_toolkit.py -v
 - `scrapling[fetchers]` for the example spider.
 - `APIFY_TOKEN` for running Actors. `S2_API_KEY` is optional and raises the Semantic Scholar limit.
 
-## Limitations
+## Limits
 
 - The access checks support your decision. They are not legal advice.
 - `page_extract.py` does not run JavaScript.
@@ -169,6 +108,12 @@ python -m unittest scripts/test_toolkit.py -v
 - Library versions, Actor names and prices change. Check the current documentation and `apify_actor.py info`.
 - Semantic Scholar often limits requests without a key.
 
-## Credits and sources
+## Related toolkits
+
+- [document-processing-toolkit](https://github.com/mulosbron/document-processing-toolkit): OCR, PDF and Office files
+- [database-engineering-toolkit](https://github.com/mulosbron/database-engineering-toolkit): schemas, queries and migrations
+- [seo-and-geo-toolkit](https://github.com/mulosbron/seo-and-geo-toolkit): search visibility and content structure
+
+## Credits
 
 The toolkit was rewritten from a collection of open skills and project documentation. Projects, licenses and notices are listed in [tools/third-party-notices.md](tools/third-party-notices.md).
